@@ -6,7 +6,7 @@ export const dicaba: CaseStudy = {
   subtitle: "Real Estate Website Design & Development",
   year: "2023",
   client: "Dicaba",
-  role: "Project Manager · Designer · Framer Developer",
+  role: "Visual & UX/UI Designer · Project Manager",
   studio: "Freelance",
   duration: "3–4 weeks",
   heroImage: "/work/dicaba/hero-interior.jpg",

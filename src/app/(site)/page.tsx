@@ -13,7 +13,6 @@ import { dicaba } from "@/content/work/dicaba";
 import { entuitive } from "@/content/work/entuitive";
 import { kapi } from "@/content/work/kapi";
 import { tidli } from "@/content/work/tidli";
-import { facturante } from "@/content/work/facturante";
 import { DOCUMENTED } from "@/content/work-private/cases";
 import { griffin } from "@/content/artifacts/griffin";
 
@@ -48,7 +47,6 @@ const WORK: WorkGalleryItem[] = [
   card(dicaba, `/work/${dicaba.slug}`),
   card(kapi, `/work/${kapi.slug}`),
   card(tidli, `/work/${tidli.slug}`),
-  card(facturante, `/work/${facturante.slug}`),
 ];
 
 export default function Home() {

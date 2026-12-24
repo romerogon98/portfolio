@@ -13,26 +13,26 @@ import DecodeText from "@/components/DecodeText";
 type Tool = { name: string; logo?: string; mark?: string };
 
 const POOL: Tool[] = [
-  { name: "LLMs", mark: "AI" },
-  { name: "OpenAI", logo: "/stack/openai.svg" },
+  { name: "Figma", logo: "/stack/figma.svg" },
+  { name: "Photoshop", mark: "Ps" },
+  { name: "Illustrator", mark: "Ai" },
+  { name: "After Effects", mark: "Ae" },
+  { name: "Framer", logo: "/stack/framer.svg" },
   { name: "Claude", logo: "/stack/claude.svg" },
+  { name: "Webflow", logo: "/stack/webflow.svg" },
+  { name: "Notion", logo: "/stack/notion.svg" },
   { name: "Claude Code", logo: "/stack/claude-code.svg" },
   { name: "Sora", logo: "/stack/sora.svg" },
+  { name: "LLMs", mark: "AI" },
+  { name: "OpenAI", logo: "/stack/openai.svg" },
   { name: "v0", logo: "/stack/v0.svg" },
   { name: "Next.js", logo: "/stack/nextjs.svg" },
   { name: "React", logo: "/stack/react.svg" },
   { name: "Vercel", logo: "/stack/vercel.svg" },
   { name: "Vue", logo: "/stack/vue.svg" },
-  { name: "Figma", logo: "/stack/figma.svg" },
-  { name: "Framer", logo: "/stack/framer.svg" },
-  { name: "Webflow", logo: "/stack/webflow.svg" },
   { name: "Cursor", logo: "/stack/cursor.svg" },
   { name: "GitHub", logo: "/stack/github.svg" },
   { name: "WordPress", logo: "/stack/wordpress.svg" },
-  { name: "Notion", logo: "/stack/notion.svg" },
-  { name: "Photoshop", mark: "Ps" },
-  { name: "Illustrator", mark: "Ai" },
-  { name: "After Effects", mark: "Ae" },
 ];
 
 const SLOTS = 10;

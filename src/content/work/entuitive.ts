@@ -7,7 +7,7 @@ export const entuitive: CaseStudy = {
     "Structuring complexity into a seamless one-page site on Framer",
   year: "2022",
   client: "Entuitive Engineering",
-  role: "UX/UI Designer & Framer Developer",
+  role: "UX/UI Designer · Built in Framer",
   studio: "Freelance",
   duration: "3 months",
   heroImage: "/work/entuitive/hero.jpg",
