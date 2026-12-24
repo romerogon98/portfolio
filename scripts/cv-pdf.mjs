@@ -7,7 +7,7 @@
 //   npm run cv:pdf         (or: npm run cv:pdf -- http://localhost:3001/cv)
 //
 // Uses an installed Chrome/Brave; set CHROME_PATH to point at another one.
-import { existsSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import puppeteer from "puppeteer-core";
 
 const url = process.argv[2] ?? "http://localhost:3000/cv";
@@ -34,7 +34,22 @@ try {
   if (!new URL(page.url()).pathname.startsWith("/cv")) {
     throw new Error(`Landed on ${page.url()} instead of the CV.`);
   }
-  await page.evaluate(() => document.fonts.ready);
+  // The site's Instrument Sans is a variable font, which Chrome embeds as Type 3;
+  // some PDF readers then lose the spaces between words. Static cuts of the same
+  // font embed as TrueType, with the space widened from 0.20 to 0.25em: strict
+  // extractors ignore narrower gaps and glue words together. PDF only.
+  const faces = [400, 500, 600, 700].map((w) => {
+    const file = new URL(`./fonts/InstrumentSans-${w}.ttf`, import.meta.url);
+    const data = readFileSync(file).toString("base64");
+    return `@font-face{font-family:"CV Sans";font-weight:${w};src:url(data:font/ttf;base64,${data})}`;
+  });
+  await page.addStyleTag({
+    content: `${faces.join("")} html, body, body * { font-family: "CV Sans", sans-serif !important; }`,
+  });
+  await page.evaluate(async () => {
+    await Promise.all([400, 500, 600, 700].map((w) => document.fonts.load(`${w} 16px "CV Sans"`)));
+    await document.fonts.ready;
+  });
   const pdf = await page.pdf({ printBackground: true, preferCSSPageSize: true });
   writeFileSync(out, pdf);
   const pages = Buffer.from(pdf).toString("latin1").match(/\/Type\s*\/Page\b/g)?.length ?? 0;

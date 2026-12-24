@@ -15,9 +15,9 @@ const SOCIALS = [
 // Hero: the role lines render as a WebGL vector wordmark filling the
 // background (selection marquee follows the pointer), with the B&W portrait
 // centered on top.
-const LINES = ["NO-CODE DEVELOPER", "UX/UI DESIGNER", "CREATIVE"];
+const LINES = ["VISUAL DESIGNER", "UX/UI DESIGNER", "PRODUCT DESIGNER"];
 // One word per row on narrow screens so the type stays large around the photo.
-const COMPACT_LINES = ["NO-CODE", "DEVELOPER", "UX/UI", "DESIGNER", "CREATIVE"];
+const COMPACT_LINES = ["VISUAL", "UX/UI", "PRODUCT", "DESIGNER"];
 
 function useBerlinTime() {
   const [t, setT] = useState("");
@@ -64,7 +64,7 @@ export default function Hero() {
       className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-black text-white"
     >
       <h1 className="sr-only">
-        Gonzalo Romero — No-code developer, UX/UI designer, creative.
+        Gonzalo Romero — Visual designer, UX/UI designer and product designer.
       </h1>
 
       <VectorWordmark
@@ -84,6 +84,16 @@ export default function Hero() {
           />
         </div>
       </div>
+
+      {/* The portrait covers the middle of the wordmark, so the roles also sit
+          in plain text: under the photo on small screens, in the bottom bar
+          on desktop. */}
+      <p
+        aria-hidden
+        className="hero-bar pointer-events-none absolute inset-x-0 top-[calc(50%+23vh+1.25rem)] z-30 px-6 text-center font-mono text-[11px] font-medium uppercase leading-relaxed tracking-[0.2em] text-white/80 lg:top-auto lg:bottom-0 lg:py-5"
+      >
+        Visual · UX/UI · Product Designer
+      </p>
 
       <div className="hero-bar absolute inset-x-0 bottom-0 z-30 flex items-center justify-between px-6 py-5 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-white/70 sm:px-10">
         <span>

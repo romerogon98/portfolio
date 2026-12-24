@@ -77,15 +77,15 @@ export default function About() {
           <div className="about-line mt-5 flex gap-4">
             <span className="mt-[0.9em] hidden h-2.5 w-2.5 shrink-0 bg-accent-500 sm:block" />
             <h2 className="text-[clamp(1.75rem,3.6vw,3.25rem)] font-medium leading-[1.08] tracking-[-0.03em]">
-              I design and build digital products with usability, craft and{" "}
-              <span className="text-white/90">emotion</span> — now shaping{" "}
-              <em className="not-italic text-accent-500">AI-era</em>{" "}
-              workflows as a hybrid designer &amp; developer.
+              I design digital products with usability, craft and{" "}
+              <span className="text-white/90">emotion</span> — from the{" "}
+              <em className="not-italic text-accent-500">visual language</em> to
+              the interface and the product behind it.
             </h2>
           </div>
 
           <p className="about-bio mt-8 max-w-2xl text-[clamp(1.25rem,2.3vw,1.9rem)] leading-[1.25] tracking-[-0.02em] text-white/35 sm:pl-[calc(0.625rem+1rem)]">
-            Currently designing &amp; building at{" "}
+            Currently designing at{" "}
             <StrokeLink href={LITEBOX_URL} className="text-white">
               Litebox
             </StrokeLink>

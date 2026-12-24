@@ -23,9 +23,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gonzalo Romero — UX/UI Designer & No-Code Developer",
+  title: "Gonzalo Romero — Visual, UX/UI & Product Designer",
   description:
-    "Portfolio of Gonzalo Romero, UX/UI Designer and No-Code Developer based in Germany.",
+    "Portfolio of Gonzalo Romero, a visual, UX/UI and product designer based in Germany.",
   // NDA client work is listed openly, so keep every page out of search results.
   robots: { index: false, follow: false },
 };

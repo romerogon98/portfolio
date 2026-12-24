@@ -11,7 +11,7 @@ export const aiCouncil: CaseStudy = {
   subtitle: "Branding and marketing site for a technical AI conference, designed and built in Claude Code",
   year: "2026",
   client: "AI Council",
-  role: "UX/UI Designer · Design Engineer",
+  role: "Visual & UX/UI Designer · Built in Claude Code",
   studio: "Litebox",
   duration: "2 months — 1-month revamp, 1-month full site",
   tint: "from-blue-700 to-neutral-950",

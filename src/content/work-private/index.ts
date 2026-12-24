@@ -21,5 +21,4 @@ export const PRIVATE_PROJECTS: PrivateProjectEntry[] = [
   { slug: "resolve", title: "Resolve", status: "ongoing" },
   { slug: "superwall", title: "Superwall", status: "soon" },
   { slug: "vu", title: "VU", status: "documented" },
-  { slug: "workada", title: "Workada", status: "ongoing" },
 ];

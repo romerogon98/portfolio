@@ -9,27 +9,39 @@ gsap.registerPlugin(ScrollTrigger);
 type Category = { name: string; items: string[] };
 
 const CATEGORIES: Category[] = [
-  { name: "Design", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "After Effects"] },
   {
-    name: "UX / UI",
+    name: "Visual Design",
+    items: ["Figma", "Brand Direction", "Illustration", "Adobe Photoshop", "Adobe Illustrator"],
+  },
+  {
+    name: "UX / UI Design",
     items: [
       "User Research",
       "Usability Testing",
-      "Wireframing & Prototyping",
-      "Design Systems",
       "Information Architecture",
+      "Wireframing",
+      "Responsive UI",
     ],
   },
   {
-    name: "AI & Hybrid Development",
-    items: ["Claude", "Claude Code", "Cursor", "OpenAI", "v0", "Sora"],
-  },
-  { name: "No-Code Development", items: ["Framer", "Webflow", "WordPress (Elementor)"] },
-  {
-    name: "Frontend & Deploy",
-    items: ["HTML", "CSS", "React", "Next.js", "Vue", "GitHub", "Vercel"],
+    name: "Product Design",
+    items: [
+      "User Flows",
+      "Design Systems & Tokens",
+      "Interactive Prototypes",
+      "Accessibility & Contrast",
+      "Developer Handoff",
+    ],
   },
   { name: "Motion & 3D", items: ["Motion Graphics", "After Effects", "3D basics"] },
+  {
+    name: "AI-Assisted Design",
+    items: ["Claude", "Claude Code", "Cursor", "OpenAI", "v0", "Sora"],
+  },
+  {
+    name: "Bringing It to Code",
+    items: ["Framer", "Webflow", "WordPress (Elementor)", "HTML & CSS", "React / Next.js", "GitHub"],
+  },
 ];
 
 export default function Skills() {
@@ -95,12 +107,13 @@ export default function Skills() {
           <span className="font-mono text-xs uppercase tracking-widest text-white/40">
             (Skills)
           </span>
-          {/* text-pretty avoids a lone last word; nowrap keeps "5+ years" and
-              "no-code" from splitting across lines. */}
+          {/* text-pretty avoids a lone last word; nowrap keeps "8 years" and
+              "UX/UI" from splitting across lines. */}
           <h2 className="mt-6 max-w-md text-pretty text-[clamp(1.5rem,3.5vw,2.5rem)] font-normal leading-[1.1] tracking-[-0.03em]">
-            Multimedia designer with <span className="whitespace-nowrap">5+ years</span> of
-            experience, focused on <span className="text-accent-400">UX/UI</span> and{" "}
-            <span className="whitespace-nowrap text-accent-400">no-code</span> development.
+            Designer with <span className="whitespace-nowrap">8 years</span> in digital, working
+            across <span className="text-accent-400">visual</span>,{" "}
+            <span className="whitespace-nowrap text-accent-400">UX/UI</span> and{" "}
+            <span className="text-accent-400">product</span> design.
           </h2>
 
         </div>

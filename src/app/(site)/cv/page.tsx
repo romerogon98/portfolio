@@ -2,17 +2,18 @@ import Image from "next/image";
 import Nav from "@/components/Nav";
 import DownloadCvButton from "@/components/DownloadCvButton";
 
-// Source of truth: Figma "CV & Portfolio" → CV → CV_Romero-2026-November-EN.
+// Based on Figma "CV & Portfolio" → CV → CV_Romero-2026-November-EN, plus the
+// December 2026 update made here first.
 // `**text**` renders as SemiBold ink; everything else uses the body grey.
 
 export const metadata = {
-  title: "CV — Gonzalo Romero",
+  title: "CV | Gonzalo Romero",
   description:
-    "Product designer with 8 years in digital design — design systems, SaaS and AI-assisted prototyping. I design in Figma and use Claude daily to turn ideas into clickable interfaces in hours.",
+    "Visual, UX/UI and product designer with 8 years in digital design: websites, brand, motion, product and design built in code.",
 };
 
 const HEADLINE =
-  "Senior Product Designer (UI/UX) · Design systems, SaaS & AI-assisted prototyping · Remote / Frankfurt";
+  "Senior Product Designer · Visual & UX/UI Design · Creative & Motion · Remote / Frankfurt";
 
 const CONTACT = [
   { value: "romerogon98@gmail.com", href: "mailto:romerogon98@gmail.com" },
@@ -27,46 +28,49 @@ const CONTACT = [
 ];
 
 const ABOUT = [
-  "Product designer with **8 years in digital design** and **4 focused on UX/UI**, owning product work end to end — framing the problem, mapping flows, prototyping and shipping the final interface.",
-  "At Litebox I design **B2B SaaS and developer-facing products** for Silicon Valley clients — LLM platforms, API companies and fintech — inside a **shared design system in Figma**, working directly with front-end engineers.",
+  "**Visual, UX/UI and product designer** with **8 years in digital design** and **4 focused on UX/UI**, owning product work end to end: framing the problem, mapping flows, prototyping and shipping the final interface.",
+  "At Litebox I do **creative work for a wide mix of projects**, many of them for **Silicon Valley startups**: websites, visual direction, motion and product design. No two projects look the same, and that is what I enjoy most.",
   "**AI is part of my daily workflow**: I design in Figma and use Claude to research, explore and prototype, so ideas become clickable interfaces **in hours, not weeks**. Background in graphic design, motion and web; I founded and ran my own design studio.",
 ];
 
 const SKILLS = [
-  "**Design** — Figma (auto-layout, variables, components), design systems, UX research, usability testing, prototyping",
-  "**Build** — Framer, Webflow, HTML/CSS, React / Next.js",
-  "**AI** — Claude, Claude Code, Cursor, v0, ChatGPT",
+  "**Visual:** Figma, Photoshop, Illustrator, After Effects, brand direction, motion",
+  "**UX/UI:** UX research, usability testing, information architecture, wireframing, responsive UI",
+  "**Product:** user flows, design systems (variables, tokens, components), prototyping, handoff",
+  "**AI & build:** Claude, Claude Code, Cursor, v0 · Framer, Webflow, HTML/CSS, React / Next.js",
 ];
 
 const EXPERIENCE = [
   {
-    role: "Hybrid Designer",
+    role: "Product & Visual Designer",
     org: "Litebox",
-    period: "October 2025 — Present",
+    period: "October 2025 - Present",
     bullets: [
-      "Design B2B SaaS and product interfaces for LLM platforms, API companies and fintech — user flows, wireframes, interactive prototypes and the final responsive UI.",
-      "Key projects: Griffin, the UK's first full-stack Banking-as-a-Service platform, and VU Security — shaping the design direction with the client from early stages through to build.",
-      "Work inside a shared design system in Figma (auto-layout, components, design tokens), extending and maintaining it so patterns stay consistent across projects.",
-      "Rapid prototyping with AI tooling (Claude, Cursor, v0), turning concepts into clickable interfaces in hours rather than weeks.",
-      "Hand off and collaborate closely with front-end engineers so designs ship as specified. 6+ products and sites delivered since October 2025.",
+      "Work on creative projects for Silicon Valley startups and international companies, across AI, robotics, fintech, security and e-commerce.",
+      "Websites and landing pages: concept, art direction, UI and responsive design, from the first references to launch.",
+      "Visual identity and direction: benchmarks, style tiles, typography, color and illustration.",
+      "Motion and interaction: animated heroes, scroll storytelling, microinteractions and interactive graphics.",
+      "Product design: user flows, prototypes and design systems in Figma for platforms and marketplaces.",
+      "Design to code: as Litebox grows its development side, I also build the sites I design, using Claude Code and React / Next.js alongside our engineers.",
+      "Present ideas directly to clients and refine them together, often on several projects at once.",
     ],
   },
   {
     role: "UX/UI Designer & Brand Strategist",
     org: "Avans",
-    period: "August 2022 — October 2025",
+    period: "August 2022 - October 2025",
     bullets: [
-      "Created and maintained scalable design systems that held UI and brand consistency across concurrent SaaS and enterprise web products.",
+      "Created and maintained design systems that kept UI and brand consistent across several web projects at once.",
       "Ran user research and usability testing, translating findings into information architecture and interaction design decisions.",
       "Built wireframes, user flows and interactive prototypes to drive discovery phases and design sprints.",
-      "Lead designer within the UI team — ran client and stakeholder workshops and defined project direction.",
+      "Lead designer within the UI team: ran client and stakeholder workshops and defined project direction.",
       "Used product metrics and user feedback to iterate and optimize design decisions.",
     ],
   },
   {
     role: "Founder & Creative Director",
     org: "Sayes",
-    period: "January 2018 — August 2022",
+    period: "January 2018 - August 2022",
     bullets: [
       "Founded and ran a digital design studio, leading creative direction and end-to-end delivery, with direct client management from pitch to launch.",
       "Website design and development in WordPress, ensuring responsive UX/UI experiences.",
@@ -77,22 +81,22 @@ const EXPERIENCE = [
 
 const COURSES = [
   {
-    title: "UX/UI Design Career — Coderhouse",
-    detail: "Oct 2021 – Feb 2022 · Final grade 10",
+    title: "UX/UI Design Career · Coderhouse",
+    detail: "Oct 2021 - Feb 2022 · Final grade 10",
   },
 ];
 
 const ACADEMICS = [
   {
-    title: "Multimedia Designer — Escuela Multimedial DaVinci",
-    detail: "Mar 2017 – Dec 2020 · Final grade 8.20",
+    title: "Multimedia Designer · Escuela Multimedial DaVinci",
+    detail: "Mar 2017 - Dec 2020 · Final grade 8.20",
   },
 ];
 
 const LANGUAGES = [
-  "**Spanish** — Native",
-  "**English** — B2 · Professional working proficiency",
-  "**German** — A1 · Currently learning",
+  "**Spanish:** Native",
+  "**English:** B2 · Professional working proficiency",
+  "**German:** A1 · Currently learning",
 ];
 
 // Renders `**bold**` spans as SemiBold ink.
@@ -222,7 +226,7 @@ export default function CvPage() {
               </section>
 
               <section>
-                <SectionTitle>Academics</SectionTitle>
+                <SectionTitle>Education</SectionTitle>
                 <div className="mt-4 flex flex-col gap-4 print:mt-1.5">
                   {ACADEMICS.map((a) => (
                     <Entry key={a.title} {...a} />
@@ -231,7 +235,7 @@ export default function CvPage() {
               </section>
 
               <section>
-                <SectionTitle>Language</SectionTitle>
+                <SectionTitle>Languages</SectionTitle>
                 <ul className="mt-4 flex flex-col gap-2 print:mt-1.5 print:gap-0.5">
                   {LANGUAGES.map((l) => (
                     <li key={l}>
